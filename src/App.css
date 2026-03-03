@@ -1,0 +1,97 @@
+/* Import Lexend Deca from Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@300;400;500;600;700&display=swap");
+
+body {
+  margin: 0;
+  font-family: "Lexend Deca", sans-serif;
+  background: linear-gradient(135deg, #fff0f5 0%, #ffe4e1 50%, #fffafa 100%);
+  color: #333;
+}
+
+/* Cozy layout background overrides */
+.cozy-layout {
+  background: transparent !important;
+  min-height: 100vh;
+}
+
+.cozy-header {
+  background: transparent !important;
+  padding: 20px 40px !important;
+  height: auto !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: none !important;
+  margin-bottom: 20px;
+}
+
+/* Pro & Wow Markdown Container */
+.markdown-container {
+  font-family: "Lexend Deca", sans-serif;
+  line-height: 1.7;
+  color: #4a4a4a;
+  font-size: 15px;
+}
+
+.markdown-container h1,
+.markdown-container h2,
+.markdown-container h3 {
+  color: #2c3e50;
+  margin-top: 1.5em;
+  margin-bottom: 0.5em;
+  font-weight: 600;
+}
+
+.markdown-container h1 {
+  font-size: 1.8em;
+}
+.markdown-container h2 {
+  font-size: 1.5em;
+}
+.markdown-container h3 {
+  font-size: 1.3em;
+}
+
+.markdown-container p {
+  margin-bottom: 1.2em;
+}
+
+.markdown-container ul,
+.markdown-container ol {
+  margin-bottom: 1.2em;
+  padding-left: 20px;
+}
+
+.markdown-container li {
+  margin-bottom: 0.5em;
+}
+
+.markdown-container strong {
+  color: #ff6b81;
+  font-weight: 600;
+}
+
+.markdown-container blockquote {
+  border-left: 4px solid #ff6b81;
+  margin: 1.5em 0;
+  padding: 0.5em 1em;
+  background-color: #fffafb;
+  border-radius: 0 8px 8px 0;
+  color: #666;
+  font-style: italic;
+}
+
+/* Custom Scrollbar for a pro feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #ffc2c2;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ff6b81;
+}
